@@ -1,0 +1,24 @@
+{
+  "name": "options-flow-analyzer",
+  "version": "2.0.0",
+  "description": "Daily pre-close options flow analyzer — Top 10 trade picks by 3:30 PM ET",
+  "engines": {
+    "node": "18.x",
+    "npm": "9.x"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "heroku-postbuild": "npm install --prefix client && npm run build --prefix client",
+    "dev:server": "cd server && nodemon index.js",
+    "dev:client": "cd client && npm run dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "yahoo-finance2": "^2.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

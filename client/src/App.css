@@ -479,3 +479,66 @@ html, body, #root {
   background: rgba(0,230,118,0.08);
   animation: glow 1.5s infinite;
 }
+
+/* ── Countdown pill ────────────────────────────────────────────── */
+.countdown-pill {
+  padding: 3px 10px; border-radius: 3px; font-size: 10px; font-weight: 600;
+  letter-spacing: 1px; color: var(--muted); border: 1px solid var(--border2);
+  background: var(--bg3); font-variant-numeric: tabular-nums; transition: all 0.3s;
+}
+.countdown-open { color: var(--bull); border-color: var(--bull); background: rgba(0,230,118,0.08); animation: glow 1.5s infinite; }
+
+/* ── Header updates ────────────────────────────────────────────── */
+.header-left { display: flex; flex-direction: column; gap: 2px; }
+.header-version { font-size: 9px; color: var(--muted); letter-spacing: 2px; }
+
+/* ── Scan panel (simplified — no ticker input) ─────────────────── */
+.scan-panel {
+  background: var(--bg2); border-bottom: 1px solid var(--border);
+  padding: 12px 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+}
+.scan-info { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--muted); flex: 1; }
+.scan-info-icon { font-size: 14px; }
+.scan-btns { display: flex; gap: 8px; }
+.scan-done { font-size: 11px; color: var(--bull); }
+
+/* ── Pipeline visual ────────────────────────────────────────────── */
+.prefilter-panel {
+  background: var(--bg3); border-bottom: 1px solid var(--border);
+  padding: 10px 20px; display: flex; align-items: center; gap: 12px;
+  font-size: 11px; overflow-x: auto;
+}
+.pf-block { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 80px; }
+.pf-label { font-size: 8px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; }
+.pf-val   { font-size: 18px; font-weight: 800; color: var(--text); font-family: 'Orbitron', sans-serif; }
+.pf-sub   { font-size: 9px; color: var(--muted); text-align: center; }
+.pf-arrow { color: var(--border2); font-size: 18px; }
+
+/* ── 4-Point Card ─────────────────────────────────────────────── */
+.four-pt-card {
+  background: var(--bg); border: 1px solid var(--border2); border-radius: 4px;
+  padding: 12px; display: flex; flex-direction: column; gap: 10px;
+}
+.four-pt-row  { display: flex; gap: 10px; align-items: flex-start; }
+.four-pt-num  { font-family: 'Orbitron', sans-serif; font-size: 14px; font-weight: 900; color: var(--cyan); min-width: 20px; padding-top: 2px; }
+.four-pt-label { font-size: 8px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 3px; }
+.four-pt-text  { font-size: 11px; color: var(--text); line-height: 1.5; }
+.four-pt-bullet { padding-left: 0; }
+.four-pt-risk  { color: var(--bear); }
+
+/* ── Toggle button ───────────────────────────────────────────── */
+.toggle-4pt {
+  background: none; border: 1px solid var(--border2); border-radius: 3px;
+  color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 10px;
+  padding: 4px 10px; cursor: pointer; transition: all 0.2s; width: 100%; text-align: left;
+}
+.toggle-4pt:hover { background: var(--border); }
+
+/* ── Top 10 grid ─────────────────────────────────────────────── */
+.top10-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 14px; }
+
+/* ── Detail 2-col layout ─────────────────────────────────────── */
+.detail-grid-2col { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; }
+
+/* ── Table — remove invalidation col (now in expand) ──────────── */
+.results-table { min-width: 1100px; }
